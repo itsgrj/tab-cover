@@ -50,6 +50,12 @@ Tabs that were already open start hiding after you reload them.
 
 - Hide personal details inside pages while you share your screen: email addresses, phone numbers, names.
 
+## More from me
+
+- [SigmaFlow](https://github.com/itsgrj/SigmaFlow): dictation, meeting notes and replies for the Mac.
+- [Sigma Timer](https://github.com/itsgrj/SigmaTimer): a countdown for the macOS menu bar.
+- [Snapfill](https://github.com/itsgrj/Snapfill): fills any web form in one click.
+
 ## Credits
 
 - Design tokens and icons: [IBM Carbon Design System](https://carbondesignsystem.com) (Apache 2.0).
